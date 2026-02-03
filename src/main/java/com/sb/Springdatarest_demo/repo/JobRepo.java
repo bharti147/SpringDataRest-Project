@@ -1,0 +1,14 @@
+package com.sb.Springdatarest_demo.repo;
+
+import com.sb.Springdatarest_demo.model.JobPost;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.List;
+
+
+@Repository
+public interface JobRepo extends JpaRepository<JobPost,Integer> {
+
+
+}

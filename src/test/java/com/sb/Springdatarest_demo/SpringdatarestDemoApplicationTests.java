@@ -1,0 +1,13 @@
+package com.sb.Springdatarest_demo;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class SpringdatarestDemoApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
